@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create User</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Create a new User</h2>
+        <form action="/post-crud" method="POST">
+            <div class="form-row">
+                <div class="col-12 mt-3">Email</div>
+                <input type="email" name="email" placeholder="Email" required>
+            </div>
+            <div class="form-row">
+                <div class="col-12 mt-3">Password</div>
+                <input type="password" name="password" placeholder="Password" required>
+            </div>
+            <div class="form-row">
+                <div class="col-6 mt-3">First Name</div>
+                <input type="text" name="firstName" placeholder="First Name" required>
+            </div>
+            <div class="form-row">
+                <div class="col-6 mt-3">Last Name</div>
+                <input type="text" name="lastName" placeholder="Last Name" required>
+            </div>
+            <div class="form-row">
+                <div class="col-12 mt-3">Address</div>
+                <input type="text" name="address" placeholder="1234 Main St" required>
+            </div>
+            <div class="form-row">
+                <div class="col-12 mt-3">Phone Number</div>
+                <input type="text" name="phoneNumber" placeholder="Phone Number" required>
+            </div>
+            <div class="form-row">
+                <div class="col-3 mt-3">Sex</div>
+                <select name="gender">
+                    <option value="1">Male</option>
+                    <option value="0">Female</option>
+                </select>
+            </div>
+            <div class="form-row">
+                <div class="col-3 mt-3">Role</div>
+                <select name="roleId">
+                    <option value="1">Admin</option>
+                    <option value="2">Doctor</option>
+                    <option value="3">Patient</option>
+                </select>
+            </div>
+            <button type="submit" class="btn mt-3">Sign in</button>
+        </form>
+    </div>
+</body>
+</html>

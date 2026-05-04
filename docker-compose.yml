@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  db:
+    image: mysql:8.0
+    container_name: mysql_fullstack
+    restart: always
+    environment:
+      # Mật khẩu cho tài khoản root
+      MYSQL_ROOT_PASSWORD: 12345
+      # Tự động tạo database khi khởi chạy
+      MYSQL_DATABASE: node_fulltask
+    ports:
+      # Map cổng máy ảo (3306) ra cổng máy thật (3306)
+      - "3306:3306"
+    volumes:
+      # Lưu trữ dữ liệu vào thư mục cục bộ để không bị mất khi xóa container
+      - ./mysql_data:/var/lib/mysql
